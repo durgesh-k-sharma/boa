@@ -1,0 +1,29 @@
+Boa extra credit: JIT REPL session
+(captured from a real terminal session running `cargo run -- -i`;
+ 13 inputs entered one at a time at the prompt; Ctrl-D at the end exits)
+
+$ cargo run -- -i
+> (let ((x 5)) (+ x 10))
+15
+> (define x 47)
+> x
+47
+> (+ x 4)
+51
+> (define y (* x 2))
+> (- y x)
+47
+> (let ((x 1) (z (+ x 1))) (+ x z))
+3
+> (sub1 (add1 (sub1 y)))
+93
+> (define x (+ x 1))
+> x
+48
+> (+ q 1)
+error: Unbound variable identifier q
+> (let ((a 1) (a 2)) a)
+error: Duplicate binding: a
+> (+ x y)
+142
+>

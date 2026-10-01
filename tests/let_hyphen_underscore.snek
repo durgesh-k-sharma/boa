@@ -1,0 +1,1 @@
+(let ((my-var 3) (other_var 4)) (* my-var other_var))
